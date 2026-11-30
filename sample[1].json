@@ -1,0 +1,35 @@
+{
+    "vehicles": [
+        {
+            "type": "CombustionCar",
+            "vehicle_id": "CAR-01",
+            "brand": "Toyota",
+            "model": "Corolla",
+            "year": 2021,
+            "daily_cost": 25.0,
+            "fuel_l_per_100km": 6.5,
+            "tank_liters": 50.0
+        },
+        {
+            "type": "ElectricVehicle",
+            "vehicle_id": "EV-01",
+            "brand": "Tesla",
+            "model": "Model 3",
+            "year": 2023,
+            "daily_cost": 30.0,
+            "battery_kwh": 60.0,
+            "consumption_kwh_100km": 15.0
+        },
+        {
+            "type": "HeavyTruck",
+            "vehicle_id": "TR-01",
+            "brand": "MAN",
+            "model": "TGX",
+            "year": 2020,
+            "daily_cost": 80.0,
+            "fuel_l_per_100km": 28.0,
+            "tank_liters": 400.0,
+            "payload_tons": 18.0
+        }
+    ]
+}

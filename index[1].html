@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Διαχείριση στόλου</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <header><p>Fleet Manager</p><h1>Διαχείριση στόλου</h1></header>
+  $notice
+  <section aria-labelledby="new">
+    <h2 id="new">Νέο όχημα</h2>
+    <form method="post" action="/vehicles">
+      <label>Κωδικός<input name="code" maxlength="24" value="$code" required></label>
+      <label>Μάρκα<input name="brand" maxlength="60" value="$brand" required></label>
+      <label>Μοντέλο<input name="model" maxlength="60" value="$model" required></label>
+      <label>Τύπος<select name="type_id" required><option value="">Επίλεξε τύπο</option>$options</select></label>
+      <label>Έτος<input name="year" type="number" min="1950" max="2100" value="$year" required></label>
+      <label>Ημερήσιο κόστος (€)<input name="daily_cost" inputmode="decimal" maxlength="12" value="$daily_cost" required></label>
+      <button>Καταχώριση οχήματος</button>
+    </form>
+  </section>
+  <section aria-labelledby="fleet">
+    <h2 id="fleet">Οχήματα <small>($count)</small></h2>
+    <div class="table-wrap">
+      <table aria-labelledby="fleet">
+        <thead><tr><th>Κωδικός</th><th>Μάρκα</th><th>Μοντέλο</th><th>Τύπος</th><th>Έτος</th><th>Κόστος/ημέρα</th></tr></thead>
+        <tbody>$rows</tbody>
+      </table>
+    </div>
+  </section>
+</main>
+</body>
+</html>
